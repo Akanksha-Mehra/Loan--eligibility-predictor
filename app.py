@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 
 st.set_page_config(page_title="Loan Eligibility Predictor")
 
-model = joblib.load("loan_model.pkl")
+model = joblib.load("loan_model (1).pkl")
 features = joblib.load("features (1).pkl")
 
 st.title("Loan Eligibility Predictor")
